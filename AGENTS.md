@@ -1,3 +1,3 @@
 # network-scanner
 
-Simple network port scanner CLI. Scan IP ranges with timeout and service detection.
+Port scanner with service detection
