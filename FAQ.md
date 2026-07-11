@@ -1,7 +1,10 @@
 # FAQ
 
 ## What is network-scanner?
-Port scanner with service detection
+Network Scanner
 
 ## Dependencies?
 Python stdlib only.
+
+## Author
+Jose Zuma
